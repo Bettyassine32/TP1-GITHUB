@@ -1,0 +1,8 @@
+CREATE TABLE etudiants (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(100) NOT NULL,
+    prenom VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    adresse VARCHAR(255),
+    classe VARCHAR(50) NOT NULL
+);
